@@ -5,7 +5,7 @@ const data = require('./data');
 const app = express();
 const PORT = process.env.PORT || process.env.SERVER_PORT || 3000;
 
-app.use(express.static('public'));
+app.use(express.static(path.join(__dirname, 'public')));
 
 app.get('/', (req, res) => {
   res.send(`
